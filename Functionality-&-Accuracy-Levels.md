@@ -4,7 +4,7 @@ The browser takes the text content of selected HTML tags and sends those values 
 LitrlBrowser.exe takes values from HTML on the current page -> sends to detector Python process (clickbait/satire/falsification) -> sends classification scores back to LitrlBrowser.exe
 
 ## Clickbait Detector
-The clickbait detector runs to 94% accuracy using a test set of approximately 5670 clickbait/non-clickbait headlines. The train/test set for the clickbait detector combines two well-known clickbait datasets by Potthast et al. and Chakraborty et al. (references on README.md/licenses folder).
+The clickbait detector runs to 94% accuracy using a test set of approximately 5670 clickbait/non-clickbait headlines. The train/test set for the clickbait detector combines two well-known clickbait datasets by Potthast et al. and Chakraborty et al. (2016) (references on README.md/licenses folder).
 
 From one example run:
 - SVM Validation Test set score: 0.94
