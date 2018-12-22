@@ -3,7 +3,7 @@
 - Tag all completed releases starting with "exp-" (experimental) and then the version number.
 
 ## Version Numbers
-Litrl version numbers can be interpreted as follows: StableIteration, ExperimentalIteration, Revision, Patch. We never expect to release a Stable version of the software so StableIteration will always be 0. If we increment ExperimentalIteration, you can assume the new version will not work with the old version, or that it saves data differently.
+Litrl version numbers can be interpreted as follows: StableIteration, ExperimentalIteration, Revision, Patch. A stable version of the software is never expected to be released so StableIteration will always be 0. If ExperimentalIteration is incremented, you can assume the new version will not work with the old version, or that it saves data differently.
   
 Example: 0.10.0.1 means: Unstable, Experimental Iteration 10, no revisions, one patch.
 
