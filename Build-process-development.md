@@ -1,3 +1,7 @@
+## Building new releases
+-Branch off master when working towards a new version of the software.
+-Tag all completed releases starting with "exp-" (experimental) and then the version number.
+
 ## Version Numbers
 Litrl version numbers can be interpreted as follows: StableIteration, ExperimentalIteration, Revision, Patch. We never expect to release a Stable version of the software so StableIteration will always be 0. If we increment ExperimentalIteration, you can assume the new version will not work with the old version, or that it saves data differently.
   
