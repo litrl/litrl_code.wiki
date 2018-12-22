@@ -17,11 +17,11 @@ Key files in the "clickbaitdetector" folder include:
 The detector is serialized into the "/pickles/" folder.
 
 ## Satire Detector
-The Satire Detector runs to approximately 84% accuracy consistent with Rubin, Conroy, Chen and Cornwell paper on the original web-only version of it (http://www.aclweb.org/anthology/W16-0802). We do not make any claim about its accuracy in real-world internet use. 
+The Satire Detector runs to approximately 84% accuracy on our test set consistent with the original version found in Rubin, Conroy, Chen and Cornwell's paper(http://www.aclweb.org/anthology/W16-0802). We do not make any claim about its accuracy in real-world internet use. 
 
 The training data is based on a set collected by LiT.RL and is available at http://victoriarubin.fims.uwo.ca/news-verification/data-to-go/.
 
-Originally, the Satire Detector was hosted on a webpage people could submit text into byFIMS, Western University. The Satire Detector in the Litrl Browser is essentially the same thing, with a couple of features missing and code to detect humor in text disabled due to the long amount of time it took to compute. Features were also re-written to remove the dependency on an external service and replaced with Python code.
+The Satire Detector is the oldest of the three detectors and a previous version has already been used frequently. Originally, the Satire Detector was hosted on a webpage people could submit text into by FIMS, Western University. The Satire Detector in the Litrl Browser is essentially the same thing, with a couple of features missing and code to detect humor in text disabled due to the long amount of time it took to compute. Features were also re-written to remove adependency on an external service and replaced with Python code.
 
 From one example run:
 (80/20 split)
