@@ -1,1 +1,2 @@
-Welcome to the litrl_code wiki!
+Welcome to the Litrl Browser wiki!
+
