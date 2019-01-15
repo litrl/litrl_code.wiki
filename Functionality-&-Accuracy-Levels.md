@@ -26,7 +26,7 @@ The Satire Detector runs to approximately 84% accuracy on our test set consisten
 
 The training data is based on a set collected by LiT.RL and is available at http://victoriarubin.fims.uwo.ca/news-verification/data-to-go/.
 
-The Satire Detector is the oldest of the three detectors and a previous version has already been used frequently. Originally, the Satire Detector was hosted on a webpage people could submit text into by FIMS, Western University. The Satire Detector in the Litrl Browser is essentially the same thing, with a couple of features missing and code to detect humor in text disabled due to the long amount of time it took to compute. Features were also re-written to remove adependency on an external service and replaced with Python code.
+The Satire Detector is the oldest of the three detectors and a previous version has already been used frequently. Originally, the Satire Detector was hosted on a webpage people could submit text into by FIMS, Western University. The Satire Detector in the Litrl Browser is essentially the same thing, with a couple of features missing and code to detect humor in text disabled due to the long amount of time it took to compute. Features were also re-written to remove a dependency on an external service and replaced with Python code.
 
 From one example run:
 (80/20 split)
