@@ -18,7 +18,7 @@
 ### clickbaitdetector data files:
 - CB_Headlines.sta - a very short list of clickbait headlines from Yimin Chen
 - ganguly-stop-clickbait - from 
-- .jsonl files - from 
+- .jsonl files - from [CLICKBAIT DATASET 2] Martin Potthast, Tim Gollub, Kristof Komlossy, Sebastian Schuster, Matti Wiegmann, Erika Patricia Garces Fernandez, Matthias Hagen, and Benno Stein. Crowdsourcing a Large Corpus of Clickbait on Twitter. In Proceedings of the 27th International Conference on Computational Linguistics (COLING 2018), pages 1498–1507, August 2018. The COLING 2018 Organizing Committee. (URL: https://webis.de/data/webis-clickbait-17.html)
 
 ### falsifications key source files:
 - falsifications.py - Run this script to train the falsifications detector and produce a new .dill file, which is a serialized copy of the falsificationsDetector class. The .dill file is used to avoid training the detector each time the browser starts.
