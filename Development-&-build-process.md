@@ -16,8 +16,8 @@
 - traininghandler.py - An admittedly messy approach to working with the training sets which are in separate formats - one of them was changed frequently as the clickbait detector was written and this file was used to quickly read in the headlines.
 
 ### clickbaitdetector data files:
-- CB_Headlines.sta - a very short list of clickbait headlines from Yimin Chen
-- ganguly-stop-clickbait - from 
+- CB_Headlines.sta - a very short list of clickbait headlines from Yimin Chen and a qualitative study
+- ganguly-stop-clickbait - from [CLICKBAIT DATASET 1] Abhijnan Chakraborty, Bhargavi Paranjape, Sourya Kakarla, and Niloy Ganguly. "Stop Clickbait: Detecting and Preventing Clickbaits in Online News Media”. In Proceedings of the 2016 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM), San Fransisco, US, August 2016. (URL: https://github.com/bhargaviparanjape/clickbait)
 - .jsonl files - from [CLICKBAIT DATASET 2] Martin Potthast, Tim Gollub, Kristof Komlossy, Sebastian Schuster, Matti Wiegmann, Erika Patricia Garces Fernandez, Matthias Hagen, and Benno Stein. Crowdsourcing a Large Corpus of Clickbait on Twitter. In Proceedings of the 27th International Conference on Computational Linguistics (COLING 2018), pages 1498–1507, August 2018. The COLING 2018 Organizing Committee. (URL: https://webis.de/data/webis-clickbait-17.html)
 
 ### falsifications key source files:
