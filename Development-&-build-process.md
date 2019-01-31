@@ -47,7 +47,14 @@ Files:
 - FrmColorSettings.cs - this lets you change the highlight colors for clickbait, satire, and falsifications
 - FrmErrors.cs - This is a window that appears to display error output of any of the detectors, in case anything goes wrong
 - FrmMain.cs - The main browser window.
-- FrmNewDataset.cs - This lets you create a new Sqlite database. The button to open this is on the "Statistics" window. In the Analysis tab on the main window, you can save detector results to a selected Sqlite database
+- FrmNewDataset.cs - This lets you create a new Sqlite database. The button to open this is on the "Statistics" window. In the Analysis tab on the main window, you can save detector results to a selected Sqlite database.
+- FrmSelectHtmlTags.cs - This dialog allows you to select the inner text of HTML tags that will be processed by the detectors
+- FrmSelectWebsites.cs - This is a small window that is part of the FrmStatistics window which lets you pick the website you want to see detector results from
+- FrmStatistics.cs - A window that allows you to perform basic statistics on the results from a dataset and website of your choosing (through FrmSelectWebsites.cs)
+- homepage.path - a file that contains the URL of your homepage
+- install.cmd - the batch script executed by the NSIS installer to build the Python virtual environment
+- PopupHandler.cs - This gives you a "Yes"/"No" popup if you open a link that is meant to be in a new tab or window, since the browser does not support those features.
+- py.path - the path of the bundled Python 2.7 install
 
 ### satire detector data files
 The original set by the LiT.RL lab is found under "data".
