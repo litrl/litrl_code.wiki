@@ -80,6 +80,8 @@ After you open the Visual Studio solution, set the Project Build Type to Debug|x
 Press "Start" in Visual Studio again and the browser should launch correctly.
 
 ## The Installer
-NSIS was used to create the installer, with Zip2Exe. The normal process is to ZIP everything in the Debug or Release folder after building the project in Visual Studio (make sure you EXCLUDE the PyDeps folder if you set up the Python environment, something that you probably will do for Debug). Zip2Exe was used with a custom Modern.nsh config file found under "working_installer_info" in our repository. Copy that into the config folder for Zip2Exe (normally C:\Program Files (x86)\NSIS\Contrib\zip2exe).
+NSIS was used to create the installer, with Zip2Exe. Zip2Exe was used with a custom Modern.nsh config file found under the "working_installer_info" folder in our repository. Copy that into the config folder for Zip2Exe (normally C:\Program Files (x86)\NSIS\Contrib\zip2exe).
 
-Installer name should always be: "Litrl Browser <VersionNumber as described above> Experimental"
+To build a new installer, set the Build Configuration in Visual Studio to either Debug or Release x64, build the project, run "clean.cmd" in the build output folder to remove junk files, and then ZIP everything in the output folder (make sure you EXCLUDE the PyDeps folder). Open Zip2Exe, check off the settings that are found in the "working_installer_info" folder in the repository, and browse to the location of the ZIP you just made of the build files. Automating this process more is an open issue.
+
+The installer name should always be: "Litrl Browser <VersionNumber as described above> Experimental"
