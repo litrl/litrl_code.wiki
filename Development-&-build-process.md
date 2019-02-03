@@ -1,3 +1,5 @@
+This page contains information about the files in the project, how to build it, and how to create an installer package.
+
 ## Project file structure
 
 ### folders:
@@ -40,7 +42,7 @@
 
 Files:
 - CefFrame.cs - the Blink component that is used in the browser
-- clean.cmd - removes junk files that are included in the build with the Blink component
+- clean.cmd - removes junk files that are included in the build with the Blink component, need to run this after building the project if you want to create a new installer
 - ClickbaitFrame.cs - the table that displays all of the clickbait entries in the browser
 - FrmAbout.cs - the about box for the browser
 - FrmCBEntryUserScore.cs - this is a dialog that lets users of the browser program type in their scores for clickbait headlines
@@ -54,7 +56,7 @@ Files:
 - homepage.path - a file that contains the URL of your homepage
 - install.cmd - the batch script executed by the NSIS installer to build the Python virtual environment
 - PopupHandler.cs - This gives you a "Yes"/"No" popup if you open a link that is meant to be in a new tab or window, since the browser does not support those features.
-- py.path - the path of the bundled Python 2.7 install
+- py.path - the path of the bundled Python 2.7 install, normally C:/Python27. This path may change if you install on a network drive and you can change the location of the Python path in this file if this is the case.
 
 ### satire detector data files
 The original set by the LiT.RL lab is found under "data".
