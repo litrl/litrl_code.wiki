@@ -6,7 +6,7 @@ Litrl Browser was written in C# (User Interface) and Python 2.7 (Detectors).
 Tools needed: Visual Studio Community 2017, PyScripter, pip install of the libraries used by Litrl (see the Install.cmd batch file)
 
 ### Summary of steps:
-1. Clone the repository and set the project build type to Debug x64 or Release x64.
+1. Clone the repository; in Visual Studio 2017 Community set the project build type to Debug x64 or Release x64.
 2. Build the software to restore the NuGet packages - you should get a System.ComponentModel.Win32Exception, because you need to do step 3 below
 3. Open up the build output folder (... "x64/Debug/" or "x64/Release/") and run the "install.cmd" script to setup the Python virtual environment that the browser depends on
 4. Build or press "Start" again in Visual Studio; the browser and the detectors should work.
