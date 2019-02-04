@@ -5,6 +5,13 @@ Litrl Browser was written in C# (User Interface) and Python 2.7 (Detectors).
 
 Tools needed: Visual Studio Community 2017, PyScripter, pip install of the libraries used by Litrl (see the Install.cmd batch file)
 
+### Summary of steps:
+1. Clone the repository and set the project build type to Debug x64 or Release x64.
+2. Build the software to restore the NuGet packages - you should get a System.ComponentModel.Win32Exception, because you need to do step 3 below
+3. Open up the build output folder (... "x64/Debug/" or "x64/Release/") and run the "install.cmd" script to setup the Python virtual environment that the browser depends on
+4. Build or press "Start" again in Visual Studio; the browser and the detectors should work.
+
+### Full summary of build process
 The user interface of the project was built using Visual Studio 2017 Community. There is a .sln solution file in the LITRL folder. The detectors (clickbait, satire, and falsifications) are separate from this Visual Studio project since PyScripter was used to work on them individually. There are PyScripter project files in each detector folder.
 
 After you open the Visual Studio solution, set the Project Build Type to Debug|x64 if you are making frequent changes, or Release|x64 if you are planning on building the installer. Press "Start" and the software should throw an exception. The software will build properly, but the Python virtual environment (using virtualenv) is not setup where the project was built, causing the exception. Open up the build location (.\litrl\vs_solution\LITRL\Decoy\bin\x64\Debug) and run the Install.cmd batch file. This will create the Python environment which the browser depends on. You also need the dependencies (VC++ 2017 redistributable: https://aka.ms/vs/15/release/vc_redist.x64.exe, .NET 4.6.2 (minimum) runtime: https://dotnet.microsoft.com/download/thank-you/net462). You may not need to install these because VS Community will probably install versions of these that will work.
