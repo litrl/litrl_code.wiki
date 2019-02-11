@@ -3,7 +3,7 @@ This page contains information about the files in the project, how to build it, 
 ## Building the software
 Litrl Browser was written in C# (User Interface) and Python 2.7 (Detectors).
 
-Tools needed: Visual Studio Community 2017, PyScripter, pip install of the libraries used (see the Install.cmd batch file)
+Tools needed: Visual Studio Community 2017, PyScripter (IDLE or any Python 2.7 IDE should work as well), pip install of the libraries used (see the Install.cmd batch file)
 
 ### Summary of steps:
 1. Clone the repository; in Visual Studio 2017 Community set the project build type to Debug x64 or Release x64.
