@@ -1,7 +1,7 @@
 ## How does the project work?
 The browser takes the text content of selected HTML tags and sends those values to the detectors. The detectors then output scores for that text. The scores are displayed in the right pane of the browser, and content on the current webpage is highlighted based on the settings for detector scores. You can change highlight colors and settings under "Highlight Options" for each detector.
 
-LitrlBrowser.exe takes values from HTML on the current page -> sends to detector Python process (clickbait/satire/falsification) -> sends classification scores back to LitrlBrowser.exe
+LitrlBrowser.exe takes values from HTML on the current page -> sends to detector Python process (clickbait/satire/falsification) -> which sends classification scores back to LitrlBrowser.exe
 
 ## Clickbait Detector
 The clickbait detector runs to 94% accuracy using a test set of approximately 5670 clickbait/non-clickbait headlines. The train/test set for the clickbait detector combines two well-known clickbait datasets by Potthast et al. (2018) and Chakraborty et al. (2016) (references on README.md/licenses folder).
