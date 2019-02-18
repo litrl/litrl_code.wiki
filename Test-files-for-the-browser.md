@@ -3,6 +3,8 @@ These are currently unavailable. Some exist for the clickbait detector machine l
 
 ## Manual Steps
 
+The easiest way to try all of the manual test documents for each of the three detectors is to navigate to "...\litrl_code\manual_browser_test_files" in Litrl Browser where you can browse all of these test files in a file explorer page.
+
 ### Clickbait detector
 A manual test file for the clickbait detector can be viewed in the browser by navigating to ... "litrl_code\manual_browser_test_files\clickbait_tests.html" - this contains sample headlines for clickbait and non-clickbait texts. Note that the detector does misclassify some of these (more frequently with non-clickbait headlines), as it is not perfect.
 
