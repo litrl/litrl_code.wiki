@@ -4,10 +4,10 @@ These are currently unavailable. Some exist for the clickbait detector machine l
 ## Manual Steps
 
 ### Clickbait detector
-A manual test file for the clickbait detector can be viewed in the browser by navigating to ... "litrl_code\manual_browser_test_files\clickbait.html" - this contains sample headlines for clickbait and non-clickbait. Note that the detector does misclassify some of these as it is not perfect.
+A manual test file for the clickbait detector can be viewed in the browser by navigating to ... "litrl_code\manual_browser_test_files\clickbait_tests.html" - this contains sample headlines for clickbait and non-clickbait texts. Note that the detector does misclassify some of these (more frequently with non-clickbait headlines), as it is not perfect.
 
 ### Satire detector
+Manual test files for the satire detector can be viewed in the browser by navigating to ... "litrl_code\manual_browser_test_files\satire_tests" - this contains sample headlines for satire and non-satire texts. Note that the detector does misclassify some of these as it is not perfect.
 
 ### Falsification detector
-
-### Statistics window
+Manual test files for the falsifications detector can be viewed in the browser by navigating to ... "litrl_code\manual_browser_test_files\falsification_tests" - this contains sample headlines for falsified and legitimate texts. Note that the detector does misclassify some of these as it is not perfect.
