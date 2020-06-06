@@ -5,4 +5,4 @@ Litrl Browser was developed by the Language and Information Technology Lab at We
 Please first check the issues board to see if this problem has already been brought up. If it has not, please create a new issue.
 
 ## Support
-Please first check the issues board or comment on the issues board to try and resolve any support issues. Alternatively, you can e-mail litrlbrowser@gmail.com if you have a question. As a result of lab resources, we may not be able to respond quickly or at all over e-mail; try submitting an issue first.
+Please first check the issues board or comment on the issues board to try and resolve any support issues.
